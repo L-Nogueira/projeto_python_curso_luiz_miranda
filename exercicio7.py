@@ -6,7 +6,7 @@ while True:
     subprocess.run('clear')
 
     #Cabeçalho formatado e opções do menu
-    saudacao = ' BEM VINDO A CALCULADORA EM PYTHON '
+    saudacao = ' BEM VINDO A CALCULADORA EM PYTHON '    
     print('-' * 50)
     print(f'{saudacao:=^50}')
     print('-' * 50)
